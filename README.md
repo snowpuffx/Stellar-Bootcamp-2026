@@ -175,3 +175,6 @@ The Stellar UniTour is a university roadshow bringing Stellar and Soroban smart 
 ---
 
 *Questions? Ask your facilitator during the session or reach out via the Rise In platform.*
+Full Name: Shanliah Snow E. Basas
+Course and Year: BS Computer Science, 2nd Year
+Telegram Username: @snowwx
